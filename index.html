@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>🎉 Surprise 🎉</title>
+
+  <style>
+    body {
+      margin: 0;
+      background: black;
+      overflow: hidden;
+    }
+
+    img {
+      width: 100vw;
+      height: 100vh;
+      object-fit: cover;
+      display: none;
+    }
+  </style>
+</head>
+
+<body onclick="startAudio()">
+
+<img id="foto" src="Ties.jpg.jpg">
+
+<audio id="music" loop>
+  <source src="Ties jarig.mp3.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function startAudio() {
+  const audio = document.getElementById("music");
+  const foto = document.getElementById("foto");
+
+  audio.play();
+
+  setTimeout(() => {
+    foto.style.display = "block";
+  }, 9000);
+
+  document.body.onclick = null;
+}
+</script>
+
+</body>
+</html>
